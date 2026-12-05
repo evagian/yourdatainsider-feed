@@ -1,0 +1,175 @@
+{
+ "generated_at": "2026-12-05T22:01:05Z",
+ "delay_minutes": 15,
+ "count": 15,
+ "items": [
+  {
+   "id": "c4e3ef852eaecc49",
+   "seen_at": "2026-12-05T21:43:04Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2129330677174743200",
+   "x": {
+    "post_id": "2129330677174743200",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2129330677174743200"
+   }
+  },
+  {
+   "id": "8d4581ab2f39661e",
+   "seen_at": "2026-12-05T21:32:04Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+   "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins"
+  },
+  {
+   "id": "fe95ff8d4fa0e976",
+   "seen_at": "2026-12-05T20:27:02Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2129311145727234276",
+   "x": {
+    "post_id": "2129311145727234276",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2129311145727234276"
+   }
+  },
+  {
+   "id": "eaecb9a0722dd600",
+   "seen_at": "2026-12-05T19:57:01Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2129303981344354713",
+   "x": {
+    "post_id": "2129303981344354713",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2129303981344354713"
+   }
+  },
+  {
+   "id": "4e0eb0a7a5f35434",
+   "seen_at": "2026-12-05T19:28:04Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3993f52a698781fe",
+   "seen_at": "2026-12-05T16:48:01Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+   "title": "Kraken parent Payward wins conditional OCC approval for national trust bank"
+  },
+  {
+   "id": "c41dcc8a1f059489",
+   "seen_at": "2026-12-05T13:41:55Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2129209146054725759",
+   "x": {
+    "post_id": "2129209146054725759",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2129209146054725759"
+   }
+  },
+  {
+   "id": "9ae2d83fd4b6a520",
+   "seen_at": "2026-12-05T13:08:03Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2129200642229141794",
+   "x": {
+    "post_id": "2129200642229141794",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2129200642229141794"
+   }
+  },
+  {
+   "id": "cb3a4055aeeaaebf",
+   "seen_at": "2026-12-05T04:52:02Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2ae87f7b0b7a3a53",
+   "seen_at": "2026-12-05T04:15:02Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2129066572224565678",
+   "x": {
+    "post_id": "2129066572224565678",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2129066572224565678"
+   }
+  },
+  {
+   "id": "fadcf71994b06f14",
+   "seen_at": "2026-12-05T03:21:53Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2129053059162710485",
+   "x": {
+    "post_id": "2129053059162710485",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2129053059162710485"
+   }
+  },
+  {
+   "id": "85bbc8b92be98151",
+   "seen_at": "2026-12-05T03:15:02Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2129051677949042904",
+   "x": {
+    "post_id": "2129051677949042904",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2129051677949042904"
+   }
+  },
+  {
+   "id": "3669dd98befac168",
+   "seen_at": "2026-12-05T01:50:03Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "c7787a5623b51552",
+   "seen_at": "2026-12-04T22:52:08Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+   "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "6ce7018a217a06b1",
+   "seen_at": "2026-12-04T22:14:02Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+   "tickers": [
+    "BTC"
+   ]
+  }
+ ],
+ "disclaimer": "Information only, not investment advice."
+}
