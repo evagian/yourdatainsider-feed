@@ -1,0 +1,490 @@
+{
+ "generated_at": "2026-12-26T22:31:05Z",
+ "delay_minutes": 15,
+ "count": 46,
+ "items": [
+  {
+   "id": "eb272f492a846323",
+   "seen_at": "2026-12-26T22:01:04Z",
+   "source": "X @CoinbaseMarkets",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2136945160642515144",
+   "x": {
+    "post_id": "2136945160642515144",
+    "author_id": "720487892670410753",
+    "embed_url": "https://twitter.com/i/web/status/2136945160642515144"
+   }
+  },
+  {
+   "id": "5c7f2a48557fea1c",
+   "seen_at": "2026-12-26T22:01:04Z",
+   "source": "X @CoinbaseMarkets",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2136945161313619994",
+   "x": {
+    "post_id": "2136945161313619994",
+    "author_id": "720487892670410753",
+    "embed_url": "https://twitter.com/i/web/status/2136945161313619994"
+   }
+  },
+  {
+   "id": "7bf046d1750399ae",
+   "seen_at": "2026-12-26T21:24:04Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+   "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports"
+  },
+  {
+   "id": "7e8b7ca40474e051",
+   "seen_at": "2026-12-26T21:08:47Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106703",
+   "title": "📉 📉 📉 WSJ Reports North Korean Hackers Breached Binance Employees Before $6.3B Heist."
+  },
+  {
+   "id": "afb5eeea20c557f1",
+   "seen_at": "2026-12-26T20:12:24Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106702",
+   "title": "🚨 🚨 🚨 🚨 🚨 🚨 2,881 $BTC (142,370,806 USD) transferred from unknown wallet to unknown wallet.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2cc31c2fdae09832",
+   "seen_at": "2026-12-26T19:47:03Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2136911528553058396",
+   "x": {
+    "post_id": "2136911528553058396",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2136911528553058396"
+   }
+  },
+  {
+   "id": "d52bb8b8ec979729",
+   "seen_at": "2026-12-26T19:10:05Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+   "tickers": [
+    "USDT"
+   ]
+  },
+  {
+   "id": "dc0ad0d53985bc7f",
+   "seen_at": "2026-12-26T19:00:17Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106701",
+   "title": "🚨 🚨 🚨 🚨 🚨 🚨 2,600 $BTC (128,979,617 USD) transferred from unknown wallet to unknown wallet.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "fdfb4c237f9f24fe",
+   "seen_at": "2026-12-26T18:32:16Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
+   "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
+   "tickers": [
+    "ETH",
+    "USDC"
+   ]
+  },
+  {
+   "id": "fd490d533b7fb100",
+   "seen_at": "2026-12-26T18:12:47Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+   "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data"
+  },
+  {
+   "id": "5cbc9bda3e08d727",
+   "seen_at": "2026-12-26T18:04:04Z",
+   "source": "Cointelegraph",
+   "kind": "news",
+   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "US crypto regulation: The year in review and what’s at stake in 2027"
+  },
+  {
+   "id": "3abc11ba614d45b8",
+   "seen_at": "2026-12-26T17:42:16Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2136879801499779336",
+   "x": {
+    "post_id": "2136879801499779336",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2136879801499779336"
+   }
+  },
+  {
+   "id": "624ca48b92c59f86",
+   "seen_at": "2026-12-26T17:32:18Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
+   "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
+   "tickers": [
+    "XRP"
+   ]
+  },
+  {
+   "id": "46615450a63a5763",
+   "seen_at": "2026-12-26T17:09:23Z",
+   "source": "Decrypt",
+   "kind": "news",
+   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+   "tickers": [
+    "XRP"
+   ]
+  },
+  {
+   "id": "b0574dc15aa7f27d",
+   "seen_at": "2026-12-26T16:32:17Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
+   "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
+   "tickers": [
+    "SOL"
+   ]
+  },
+  {
+   "id": "9a93e8f8fe2d5592",
+   "seen_at": "2026-12-26T16:28:32Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106700",
+   "title": "📉 📉 📉 XRP community proposal would permanently burn 30.8 billion XRP held in Ripple escrow.",
+   "tickers": [
+    "XRP"
+   ]
+  },
+  {
+   "id": "3431e2c05361da64",
+   "seen_at": "2026-12-26T16:18:26Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/16976",
+   "title": "JUST IN: 🇨🇦 Canada's second-largest telecom company 'Rogers' hit by cyberattack potentially exposing customers' names, addresses, emails, phone numbers and account numbers.."
+  },
+  {
+   "id": "e5118e35f30ba10d",
+   "seen_at": "2026-12-26T16:00:16Z",
+   "source": "Onchain Lens",
+   "kind": "telegram",
+   "link": "https://t.me/OnchainLens/8662",
+   "title": "KYLE SAMANI SELLS $118.86M IN SOL THIS MONTH.",
+   "tickers": [
+    "SOL"
+   ]
+  },
+  {
+   "id": "04800ec8c0b427aa",
+   "seen_at": "2026-12-26T15:52:40Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/16975",
+   "title": "JUST IN: 🇨🇳 Over 50 Chinese payment firms hit by AI cyberattack as hackers steal millions of yuan.."
+  },
+  {
+   "id": "791e776c092bee90",
+   "seen_at": "2026-12-26T15:25:04Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2136845513022742945",
+   "x": {
+    "post_id": "2136845513022742945",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2136845513022742945"
+   }
+  },
+  {
+   "id": "a48e218c4e0a9f5d",
+   "seen_at": "2026-12-26T15:08:49Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
+   "title": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "39bcee54767de2dc",
+   "seen_at": "2026-12-26T15:04:01Z",
+   "source": "Decrypt",
+   "kind": "news",
+   "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+   "title": "Every AI Tool You Need in 2027"
+  },
+  {
+   "id": "a6886bbe42b9e5f3",
+   "seen_at": "2026-12-26T14:08:50Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
+   "title": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "95131c2c385bd26a",
+   "seen_at": "2026-12-26T13:08:57Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
+   "title": "Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d3e7abd3a7029809",
+   "seen_at": "2026-12-26T13:05:01Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106699",
+   "title": "🚨 🚨 🚨 🚨 🚨 🚨 140,000,000 $USDT (139,896,983 USD) transferred from Tether Treasury to #Upbit .",
+   "tickers": [
+    "USDT"
+   ]
+  },
+  {
+   "id": "d8b62516345806da",
+   "seen_at": "2026-12-26T12:08:45Z",
+   "source": "Cointelegraph",
+   "kind": "news",
+   "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout"
+  },
+  {
+   "id": "d04d86139a426813",
+   "seen_at": "2026-12-26T12:02:13Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+   "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5c411a0117c9bff0",
+   "seen_at": "2026-12-26T11:24:37Z",
+   "source": "Onchain Lens",
+   "kind": "telegram",
+   "link": "https://t.me/OnchainLens/8661",
+   "title": "TRADER DOWN $7M IN 30 DAYS OPENS $22.26M BTC LONG.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f94d66abfef74f1d",
+   "seen_at": "2026-12-26T11:14:11Z",
+   "source": "Onchain Lens",
+   "kind": "telegram",
+   "link": "https://t.me/OnchainLens/8660",
+   "title": "BITCOIN’S QUANTUM EXPOSURE HITS AN ALL-TIME LOW OF 27.1%.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b1efd70862f23a1e",
+   "seen_at": "2026-12-26T10:56:15Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106698",
+   "title": "📉 📉 📉 Bitcoin miners face shrinking profitability as hashrate falls below 1 ZH/s and mining costs rise.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "61a124ba3b8a62f6",
+   "seen_at": "2026-12-26T10:48:00Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
+   "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "a5f495dd75df1466",
+   "seen_at": "2026-12-26T08:30:35Z",
+   "source": "Wu Blockchain",
+   "kind": "telegram",
+   "link": "https://t.me/wublockchainenglish/27274",
+   "title": "Binance to Shift Notified Users to Bhutan-Regulated Entity Binance Asia on Jan."
+  },
+  {
+   "id": "00cc5146c348f86d",
+   "seen_at": "2026-12-26T07:00:31Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106697",
+   "title": "📉 📉 📉 Boss Info AG PaymentHub exploit lets attacker buy 11,125 BOSS shares with one reused payment."
+  },
+  {
+   "id": "139669167aed82c8",
+   "seen_at": "2026-12-26T06:09:41Z",
+   "source": "Wu Blockchain",
+   "kind": "telegram",
+   "link": "https://t.me/wublockchainenglish/27273",
+   "title": "On-Chain Investigator Says Bybit Helped Freeze About 604,000 USDC Linked to Coinbase Exploit.",
+   "tickers": [
+    "USDC"
+   ]
+  },
+  {
+   "id": "57ae46f13df73ae5",
+   "seen_at": "2026-12-26T05:34:09Z",
+   "source": "Lookonchain",
+   "kind": "telegram",
+   "link": "https://t.me/lookonchainchannel/11779",
+   "title": "4 months ago, whale bc1pjc bought 1,200 $BTC ($75.09M) at $62,576..",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "99dc937ffc190ab0",
+   "seen_at": "2026-12-26T05:14:08Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106696",
+   "title": "🚨 🚨 🚨 1,199 $BTC (58,738,070 USD) transferred from unknown wallet to #Binance .",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d5cf7f1d2ab96c16",
+   "seen_at": "2026-12-26T04:42:13Z",
+   "source": "X @JSeyff",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2136683639941529632",
+   "x": {
+    "post_id": "2136683639941529632",
+    "author_id": "516273728",
+    "embed_url": "https://twitter.com/i/web/status/2136683639941529632"
+   }
+  },
+  {
+   "id": "be991dfc2aefa202",
+   "seen_at": "2026-12-26T04:14:06Z",
+   "source": "Wu Blockchain",
+   "kind": "telegram",
+   "link": "https://t.me/wublockchainenglish/27272",
+   "title": "Highlight Clip: Strive CEO: Now Is Probably the Best Buying Opportunity in Bitcoin's History.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "58ae46cf63018046",
+   "seen_at": "2026-12-26T03:50:20Z",
+   "source": "Onchain Lens",
+   "kind": "telegram",
+   "link": "https://t.me/OnchainLens/8659",
+   "title": "EL SALVADOR ACCUMULATES $1.53M IN BITCOIN IN 30 DAYS 🇸🇻 .",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "1412170a14fe1b2b",
+   "seen_at": "2026-12-26T03:09:05Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106695",
+   "title": "📉 📉 📉 U.S.",
+   "tickers": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "a18cfcbd70692907",
+   "seen_at": "2026-12-26T02:38:19Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106694",
+   "title": "💵 💵 💵 💵 💵 💵 💵 💵 💵 💵 250,000,000 $USDC (250,056,875 USD) minted at USDC Treasury.",
+   "tickers": [
+    "USDC"
+   ]
+  },
+  {
+   "id": "338a3a7e6fc5f238",
+   "seen_at": "2026-12-26T02:24:50Z",
+   "source": "Wu Blockchain",
+   "kind": "telegram",
+   "link": "https://t.me/wublockchainenglish/27271",
+   "title": "WSJ: Separate North Korean Group Hacked Computers of at Least 5 Binance Employees, Including 2 Executives, Before $6B Heist."
+  },
+  {
+   "id": "be75215839848440",
+   "seen_at": "2026-12-26T02:16:47Z",
+   "source": "Lookonchain",
+   "kind": "telegram",
+   "link": "https://t.me/lookonchainchannel/11777",
+   "title": "This mysterious whale keeps swapping $BTC for $ETH!.",
+   "tickers": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  {
+   "id": "ff7f352f46eec8dd",
+   "seen_at": "2026-12-26T02:00:12Z",
+   "source": "Lookonchain",
+   "kind": "telegram",
+   "link": "https://t.me/lookonchainchannel/11775",
+   "title": "Kyle Samani ( @KyleSamani ) dumped another 170,489 $SOL ($10.4M) 8 hours ago!.",
+   "tickers": [
+    "SOL"
+   ]
+  },
+  {
+   "id": "2f26e0b858c70fd9",
+   "seen_at": "2026-12-26T01:44:26Z",
+   "source": "Lookonchain",
+   "kind": "telegram",
+   "link": "https://t.me/lookonchainchannel/11773",
+   "title": "Two wallets (possibly belonging to the same whale) bought the dip, spending 18.17M $DAI to buy 11,991 $ETH at $1,515.",
+   "tickers": [
+    "DAI",
+    "ETH"
+   ]
+  },
+  {
+   "id": "da0c5fa67c5ca27c",
+   "seen_at": "2026-12-26T00:24:13Z",
+   "source": "Wu Blockchain",
+   "kind": "telegram",
+   "link": "https://t.me/wublockchainenglish/27270",
+   "title": "Highlight Clip: CZ: AI and Quantum Computing Will Eventually Kill Bitcoin If It Stops Upgrading.",
+   "tickers": [
+    "BTC"
+   ]
+  }
+ ],
+ "disclaimer": "Information only, not investment advice."
+}
