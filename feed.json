@@ -1,0 +1,509 @@
+{
+ "generated_at": "2027-01-02T16:36:04Z",
+ "delay_minutes": 15,
+ "count": 50,
+ "items": [
+  {
+   "id": "b003f9d74dde8d64",
+   "seen_at": "2027-01-02T16:20:15Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/17038",
+   "title": "JUST IN: 🇯🇵 Japanese banks and other financial institutions could deliberately shut down services for a month to defend against AI cyberattacks.."
+  },
+  {
+   "id": "abdef1e2d18fd1c8",
+   "seen_at": "2027-01-02T16:08:54Z",
+   "source": "Decrypt",
+   "kind": "news",
+   "link": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027",
+   "title": "Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027",
+   "tickers": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  {
+   "id": "0539d145f4fac74d",
+   "seen_at": "2027-01-02T15:46:04Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/could-gravitational-waves-finish-an-infinite-calculation-in-two-seconds/",
+   "title": "Could gravitational waves finish an infinite calculation in two seconds?"
+  },
+  {
+   "id": "66d3e78c0a04138f",
+   "seen_at": "2027-01-02T15:18:24Z",
+   "source": "Lookonchain",
+   "kind": "telegram",
+   "link": "https://t.me/lookonchainchannel/11877",
+   "title": "This guy made $1.58M by longing #oil in less than a day!."
+  },
+  {
+   "id": "7b557cb35a287106",
+   "seen_at": "2027-01-02T15:16:59Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/17037",
+   "title": "JUST IN: 🇺🇸 President Donald Trump says the US has the \"greatest economy in history.\"."
+  },
+  {
+   "id": "77ce9e863765fabf",
+   "seen_at": "2027-01-02T15:09:45Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/17035",
+   "title": "JUST IN: 🇮🇷 🇸🇦 Iran attacks Saudi Aramco's Ras Tanura oil refinery in Saudi Arabia.."
+  },
+  {
+   "id": "12884aaa08caa299",
+   "seen_at": "2027-01-02T14:52:38Z",
+   "source": "X @EricBalchunas",
+   "kind": "x",
+   "link": "https://x.com/i/web/status/2139373735555604977",
+   "x": {
+    "post_id": "2139373735555604977",
+    "author_id": "149571760",
+    "embed_url": "https://twitter.com/i/web/status/2139373735555604977"
+   }
+  },
+  {
+   "id": "d182ad765ff9bf32",
+   "seen_at": "2027-01-02T14:46:45Z",
+   "source": "Lookonchain",
+   "kind": "telegram",
+   "link": "https://t.me/lookonchainchannel/11876",
+   "title": "Whale 0x9cc1 went long on 295,510 $CL ($26.8M) at an entry price of $91.28 over the past 4 hours, becoming the largest $CL long holder.."
+  },
+  {
+   "id": "09f8fbcb16cfe3ac",
+   "seen_at": "2027-01-02T14:46:04Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/ethereums-stablecoin-lead-grew-by-6-billion-as-tron-lost-3-billion-in-usdt/",
+   "title": "Ethereum’s stablecoin lead grew by $6 billion as Tron lost $3 billion in USDT",
+   "tickers": [
+    "ETH",
+    "TRX",
+    "USDC",
+    "USDT"
+   ]
+  },
+  {
+   "id": "fe06382dd2448888",
+   "seen_at": "2027-01-02T14:33:02Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/17034",
+   "title": "JUST IN: Strait of Hormuz is effectively shut down as shipping traffic has almost completely halted.."
+  },
+  {
+   "id": "e367921ab46bf123",
+   "seen_at": "2027-01-02T14:08:53Z",
+   "source": "Decrypt",
+   "kind": "news",
+   "link": "https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained",
+   "title": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained"
+  },
+  {
+   "id": "2a590f80668c82e2",
+   "seen_at": "2027-01-02T14:02:42Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/17033",
+   "title": "JUST IN: 🇮🇷 🇺🇸 Iran warns it will strike energy infrastructure across the Middle East, saying the US has \"opened the door to attacks on oil refineries and petrochemical plants.\"."
+  },
+  {
+   "id": "fa5d966d50fb359f",
+   "seen_at": "2027-01-02T13:54:37Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/17032",
+   "title": "JUST IN: Ethereum offers up to $5,000,000 to break its post-quantum cryptography defenses..",
+   "tickers": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "bd25ff212202d116",
+   "seen_at": "2027-01-02T13:50:04Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/relay-is-back-on-most-chains-but-users-still-need-new-deposit-addresses/",
+   "title": "Relay is back on most chains, but users still need new deposit addresses"
+  },
+  {
+   "id": "d012b7d02182e114",
+   "seen_at": "2027-01-02T13:44:00Z",
+   "source": "Cointelegraph",
+   "kind": "news",
+   "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction"
+  },
+  {
+   "id": "5759dce65aa80feb",
+   "seen_at": "2027-01-02T13:42:51Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/17030",
+   "title": "JUST IN: Iran says the Strait of Hormuz is now closed.."
+  },
+  {
+   "id": "7a9f29c233928f76",
+   "seen_at": "2027-01-02T13:24:16Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/17029",
+   "title": "JUST IN: 20% of the world's oil supply is now at risk as US-Israeli war with Iran resumes, Bloomberg reports.."
+  },
+  {
+   "id": "68322a78ccd1e02a",
+   "seen_at": "2027-01-02T13:12:53Z",
+   "source": "Onchain Lens",
+   "kind": "telegram",
+   "link": "https://t.me/OnchainLens/8715",
+   "title": "Load up more $HYPE.",
+   "tickers": [
+    "HYPE"
+   ]
+  },
+  {
+   "id": "c2071b945e3d3a4e",
+   "seen_at": "2027-01-02T12:46:04Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/bitcoin-mining-efficiency-electricity-consumption/",
+   "title": "A Bitcoin mine could cut its power draw and still run for 41 extra days a year",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3f96fef708800014",
+   "seen_at": "2027-01-02T12:13:31Z",
+   "source": "Wu Blockchain",
+   "kind": "telegram",
+   "link": "https://t.me/wublockchainenglish/27340",
+   "title": "2026 Top 10 Project Updates.",
+   "tickers": [
+    "AAVE",
+    "ETH",
+    "HYPE",
+    "SOL"
+   ]
+  },
+  {
+   "id": "a6a5f5f8ad0a3ce4",
+   "seen_at": "2027-01-02T11:46:04Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/bitcoin-18-genesis-block-bailout/",
+   "title": "What happened to the bank bailout Satoshi immortalized in Bitcoin’s first block",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "01f3da371797dac3",
+   "seen_at": "2027-01-02T11:18:00Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/",
+   "title": "Bitcoin fell nearly 4% as Israel announced a joint operation with the US in Iran",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "72865c06194e0170",
+   "seen_at": "2027-01-02T10:46:01Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/",
+   "title": "Buying Bitcoin every month in 2026 still left a $3,782 loss on $12,000",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5e110935b69f8ec0",
+   "seen_at": "2027-01-02T09:46:01Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/why-two-bitcoin-buyers-at-the-same-swiss-exchange-can-face-different-tax-checks/",
+   "title": "Why two Bitcoin buyers at the same Swiss exchange can face different tax checks",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "685d0e3703193965",
+   "seen_at": "2027-01-02T09:09:00Z",
+   "source": "Onchain Lens",
+   "kind": "telegram",
+   "link": "https://t.me/OnchainLens/8714",
+   "title": "WHALE DOWN $10.3M HOLDS $24.56M IN LONGS.",
+   "tickers": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "d60111b8b4aeb95d",
+   "seen_at": "2027-01-02T09:04:32Z",
+   "source": "Onchain Lens",
+   "kind": "telegram",
+   "link": "https://t.me/OnchainLens/8713",
+   "title": "ARTHUR HAYES DUMPS HIS ENTIRE PORTFOLIO 🔴 .",
+   "tickers": [
+    "ENA",
+    "HYPE",
+    "UNI",
+    "VVV"
+   ]
+  },
+  {
+   "id": "f463bf16a5c728a6",
+   "seen_at": "2027-01-02T09:04:00Z",
+   "source": "Cointelegraph",
+   "kind": "news",
+   "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "December crypto hack losses fall 25% to $206M, PeckShield says"
+  },
+  {
+   "id": "78b2fd3bfbed1a6c",
+   "seen_at": "2027-01-02T09:00:18Z",
+   "source": "Lookonchain",
+   "kind": "telegram",
+   "link": "https://t.me/lookonchainchannel/11873",
+   "title": "Arthur Hayes( @CryptoHayes ) is dumping his entire portfolio!.",
+   "tickers": [
+    "ENA",
+    "HYPE",
+    "UNI",
+    "VVV"
+   ]
+  },
+  {
+   "id": "3039b49e628cd570",
+   "seen_at": "2027-01-02T07:50:13Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106819",
+   "title": "📉 📉 📉 Alby shuts down systems after hackers breach Bitcoin wallet service and users report missing funds.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "667894e4f15c36a2",
+   "seen_at": "2027-01-02T07:48:01Z",
+   "source": "Cointelegraph",
+   "kind": "news",
+   "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "China proposes AI law requiring companies to keep systems under control"
+  },
+  {
+   "id": "4b2af79c09f44d25",
+   "seen_at": "2027-01-02T04:54:06Z",
+   "source": "Wu Blockchain",
+   "kind": "telegram",
+   "link": "https://t.me/wublockchainenglish/27339",
+   "title": "Franklin Templeton Predicts AI Could Identify Satoshi Nakamoto in 2027.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "aed5d40fe58f34d7",
+   "seen_at": "2027-01-02T04:18:12Z",
+   "source": "Wu Blockchain",
+   "kind": "telegram",
+   "link": "https://t.me/wublockchainenglish/27338",
+   "title": "Highlight Clip: Nic Carter: Why Do Bitcoin's Core Developers Avoid the Spotlight?.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "668f2085e90477e4",
+   "seen_at": "2027-01-02T02:32:46Z",
+   "source": "Onchain Lens",
+   "kind": "telegram",
+   "link": "https://t.me/OnchainLens/8712",
+   "title": "EL SALVADOR CONTINUES BUYING BITCOIN 🇸🇻 .",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "bc38e2e30f35caac",
+   "seen_at": "2027-01-02T02:02:46Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106818",
+   "title": "📉 📉 📉 Bitcoin Falls Below $47,000 as U.S.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "28d800ba71ca63d0",
+   "seen_at": "2027-01-02T01:20:19Z",
+   "source": "Lookonchain",
+   "kind": "telegram",
+   "link": "https://t.me/lookonchainchannel/11872",
+   "title": "Whale t1MYTM keeps accumulating $ZEC, withdrawing another 4,920 $ZEC ($5.11M) from #Gate 6 hours ago..",
+   "tickers": [
+    "ZEC"
+   ]
+  },
+  {
+   "id": "bcb601f8efa112e4",
+   "seen_at": "2027-01-02T01:14:42Z",
+   "source": "Lookonchain",
+   "kind": "telegram",
+   "link": "https://t.me/lookonchainchannel/11871",
+   "title": "The market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss..",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3916a6c0f7ad6e9a",
+   "seen_at": "2027-01-02T00:48:23Z",
+   "source": "Lookonchain",
+   "kind": "telegram",
+   "link": "https://t.me/lookonchainchannel/11869",
+   "title": "Whale 0x212d keeps adding to his $BTC long as the market drops, now holding 1,506 $BTC ($70.2M)..",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2c3a10594bb521eb",
+   "seen_at": "2027-01-02T00:18:41Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/17028",
+   "title": "JUST IN: 🇺🇸 🇮🇱 🇮🇷 Bitcoin falls under $47,000 as US, Israel and Iran resume war..",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7c3f61c268519bdb",
+   "seen_at": "2027-01-02T00:13:42Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106817",
+   "title": "💤 A dormant address containing 0.05 $BTC (2,357 USD) has just been activated after 16.1 years!.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "95ed147d571d2533",
+   "seen_at": "2027-01-01T23:20:13Z",
+   "source": "BWEnews",
+   "kind": "telegram",
+   "link": "https://t.me/EquationNews/16727",
+   "title": "Tree: *TRUMP SAYS IRAN WAS WEEKS AWAY FROM NUCLEAR WEAPON: BBG ."
+  },
+  {
+   "id": "1fc397907ffdf8f4",
+   "seen_at": "2027-01-01T23:20:11Z",
+   "source": "Wu Blockchain",
+   "kind": "telegram",
+   "link": "https://t.me/wublockchainenglish/27337",
+   "title": "US and Israel Launch Fresh Airstrikes on Iran."
+  },
+  {
+   "id": "b43351468ff1b0df",
+   "seen_at": "2027-01-01T23:18:47Z",
+   "source": "Tree News",
+   "kind": "telegram",
+   "link": "https://t.me/TreeNewsFeed/8206",
+   "title": "*TRUMP SAYS IRAN WAS WEEKS AWAY FROM NUCLEAR WEAPON: BBG"
+  },
+  {
+   "id": "faa1d507c725e563",
+   "seen_at": "2027-01-01T23:02:41Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+   "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points"
+  },
+  {
+   "id": "b53ebda33497172c",
+   "seen_at": "2027-01-01T23:00:35Z",
+   "source": "Whale Alert",
+   "kind": "telegram",
+   "link": "https://t.me/whale_alert_io/106816",
+   "title": "💤 A dormant address containing 0.18 $BTC (8,567 USD) has just been activated after 16.1 years!.",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "fadf64730471b78f",
+   "seen_at": "2027-01-01T21:24:29Z",
+   "source": "Watcher Guru",
+   "kind": "telegram",
+   "link": "https://t.me/WatcherGuru/17027",
+   "title": "JUST IN: 🇺🇸 🇮🇷 Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran..",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5922d555be5571a6",
+   "seen_at": "2027-01-01T20:32:32Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+   "title": "Why an old Ethereum deposit file could cost a new validator its entire stake",
+   "tickers": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "a2cb9b5dc5b315ab",
+   "seen_at": "2027-01-01T20:08:58Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+   "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market"
+  },
+  {
+   "id": "99de141f14553808",
+   "seen_at": "2027-01-01T19:32:34Z",
+   "source": "CryptoSlate",
+   "kind": "news",
+   "link": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
+   "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+   "tickers": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "8a3aff76d26b32ff",
+   "seen_at": "2027-01-01T18:02:35Z",
+   "source": "Decrypt",
+   "kind": "news",
+   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "224daf8a9e8a5e23",
+   "seen_at": "2027-01-01T18:02:35Z",
+   "source": "The Block",
+   "kind": "news",
+   "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+   "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge"
+  }
+ ],
+ "disclaimer": "Information only, not investment advice."
+}
